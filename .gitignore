@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Environments
+.env
+.env.*
+
+# Build and packaging
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local outputs
+output/*.xlsx
+output/*.csv
+output/*.json
+output/*.html
+output/*.png
+output/*.pdf
+!output/screenshots/
+!output/screenshots/.gitkeep
+
+# Raw captured pages and temporary research files
+sample_data/raw/*.html
+sample_data/raw/*.json
+sample_data/raw/*.csv
+sample_data/raw/*.xlsx
+sample_data/processed/*.xlsx
+sample_data/processed/*.csv
+sample_data/processed/*.json
+!sample_data/raw/.gitkeep
+!sample_data/processed/.gitkeep
